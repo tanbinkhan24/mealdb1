@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f7f7f7;
+}
+h3 {
+    color : #333;
+}
+#mealBox {
+    padding: 8px;
+    width: 220px;
+    margin: 8px 0;
+}
+
+button {
+    padding: 8px 14px;
+    background-color: #e4572e;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+button:hover {
+    background-color: #c2431f;
+}
+#message {
+    color: #555;
+}
+.innerStyle {
+    margin: 10px;
+    padding: 10px;
+    border: 2px solid red;
+    background-color: white;
+    text-align: center;
+}
+.innerStyle img {
+    width: 200px;
+    max-width: 100%;
+}
+#showArea {
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+/*fewer columns on 
+  small screens */
+@media (max-width:900px){
+    #showArea {
+        grid-template-columns: 1fr 1fr
+    }
+}
+@media(max-width:500px){
+    #showArea{
+        grid-template-columns: 1fr;
+    }
+}
